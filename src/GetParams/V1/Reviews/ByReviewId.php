@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace TrustpilotSDK\GetParams\V1\Reviews;
 
-final class ByReviewId extends \Dmorenof\SdkRuntime\DTO
+final class ByReviewId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'apikey',

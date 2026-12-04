@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace TrustpilotSDK\DTOs\BusinessUnit\Profile;
 
-final class ContactDTO extends \Dmorenof\SdkRuntime\DTO
+final class ContactDTO extends \SDKGenerator\Runtime\DTO
 {
     public string $email;
     public string $phone;

@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace TrustpilotSDK\Collections\ReviewListResponse;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\TrustpilotSDK\DTOs\Review> */
-final class ReviewsCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\TrustpilotSDK\DTOs\Review> */
+final class ReviewsCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \TrustpilotSDK\DTOs\Review::class;
 }

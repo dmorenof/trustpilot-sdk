@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace TrustpilotSDK\DTOs\BusinessUnit\Profile;
 
-final class NumberReviewsDTO extends \Dmorenof\SdkRuntime\DTO
+final class NumberReviewsDTO extends \SDKGenerator\Runtime\DTO
 {
     public int $fiveStars;
     public int $fourStars;

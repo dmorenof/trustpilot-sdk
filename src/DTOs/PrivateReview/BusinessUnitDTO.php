@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace TrustpilotSDK\DTOs\PrivateReview;
 
-final class BusinessUnitDTO extends \Dmorenof\SdkRuntime\DTO
+final class BusinessUnitDTO extends \SDKGenerator\Runtime\DTO
 {
     public string $id;
 

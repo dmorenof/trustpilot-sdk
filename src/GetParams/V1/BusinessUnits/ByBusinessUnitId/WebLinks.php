@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace TrustpilotSDK\GetParams\V1\BusinessUnits\ByBusinessUnitId;
 
-final class WebLinks extends \Dmorenof\SdkRuntime\DTO
+final class WebLinks extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'apikey',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace TrustpilotSDK\DTOs\BusinessUnit;
 
-final class Summary extends \Dmorenof\SdkRuntime\DTO
+final class Summary extends \SDKGenerator\Runtime\DTO
 {
     public string $countryCode;
     public string $displayName;

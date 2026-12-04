@@ -8,7 +8,7 @@ use TrustpilotSDK\Configuration;
 use TrustpilotSDK\TrustpilotAPISDK;
 use TrustpilotSDK\GetParams\V1\BusinessUnits\Search as SearchParams;
 use TrustpilotSDK\V1\BusinessUnits\Search;
-use Dmorenof\SdkRuntime\Security\SecurityCredentials;
+use SDKGenerator\Runtime\Security\SecurityCredentials;
 
 $apiKey = getenv('TRUSTPILOT_API_KEY') ?: '';
 

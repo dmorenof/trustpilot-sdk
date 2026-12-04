@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace TrustpilotSDK\DTOs\CategoryListResponse;
 
-final class CategoriesDTO extends \Dmorenof\SdkRuntime\DTO
+final class CategoriesDTO extends \SDKGenerator\Runtime\DTO
 {
     public string $id;
     public string $name;
