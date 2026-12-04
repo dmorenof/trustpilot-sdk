@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace TrustpilotSDK\DTOs\Review;
 
-final class ConsumerDTO extends \Dmorenof\SdkRuntime\DTO
+final class ConsumerDTO extends \SDKGenerator\Runtime\DTO
 {
     public string $displayName;
     public string $id;

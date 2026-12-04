@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace TrustpilotSDK\DTOs;
 
-final class PrivateReviewListResponse extends \Dmorenof\SdkRuntime\DTO
+final class PrivateReviewListResponse extends \SDKGenerator\Runtime\DTO
 {
     public \TrustpilotSDK\Collections\PrivateReviewListResponse\ReviewsCollection $reviews;
     public int $totalNumberOfReviews;

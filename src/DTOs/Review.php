@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace TrustpilotSDK\DTOs;
 
-final class Review extends \Dmorenof\SdkRuntime\DTO
+final class Review extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'stars' => [

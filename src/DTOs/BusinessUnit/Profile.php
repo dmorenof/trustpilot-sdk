@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace TrustpilotSDK\DTOs\BusinessUnit;
 
-final class Profile extends \Dmorenof\SdkRuntime\DTO
+final class Profile extends \SDKGenerator\Runtime\DTO
 {
     public \TrustpilotSDK\DTOs\BusinessUnit\Profile\ContactDTO $contact;
     public string $countryCode;
